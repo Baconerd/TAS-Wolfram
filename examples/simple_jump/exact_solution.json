@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "status": "solved",
+  "angles_discrete": [
+    { "tick": 0, "yaw_index": 0, "pitch_index": 0, "yaw_degrees": 0.0, "pitch_degrees": 0.0 },
+    { "tick": 1, "yaw_index": 0, "pitch_index": 0, "yaw_degrees": 0.0, "pitch_degrees": 0.0 }
+  ],
+  "states_exact": [],
+  "macro_rows": [
+    { "w": true, "a": false, "s": false, "d": false, "p": true, "n": false, "j": true, "yaw": 0.0, "pitch": 0.0, "l": 0, "r": 0, "count": 1 },
+    { "w": true, "a": false, "s": false, "d": false, "p": true, "n": false, "j": false, "yaw": 0.0, "pitch": 0.0, "l": 0, "r": 0, "count": 1 }
+  ],
+  "diagnostics": {
+    "mode": "fixture",
+    "state_count": 0,
+    "initial_residual_norm": "0",
+    "final_residual_norm": "0",
+    "worst_constraint_id": "",
+    "candidate_evaluations": 0,
+    "repair_iterations": 0,
+    "exact_objective_value": "0",
+    "objective_deviation": "0",
+    "changed_angle_indices": []
+  }
+}
